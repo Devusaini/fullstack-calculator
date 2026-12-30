@@ -11,7 +11,7 @@ const sendChatBtn = document.getElementById("send-chat-btn");
 const micBtn = document.getElementById("mic-btn");
 const voiceToggleBtn = document.getElementById("voice-toggle-btn");
 
-const API_URL = "http://16.176.29.3:8000";
+const API_URL = "your-backend-api-url"; // Replace with your actual backend API URL
 
 // Calculator & Voice state
 let currentValue = "0";
