@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calculator App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app-container">
+
+        <!-- Calculator Section -->
+        <section class="calculator-panel">
+
+            <!-- Header -->
+            <header class="calculator-header">
+                <h2>Calculator</h2>
+            </header>
+
+            
+        <!-- Display -->
+        <div class="display">
+            <div id="previous"></div>
+            <div id="current">0</div>
+        </div>
+
+
+            <!-- Optional Note -->
+            <input
+                type="text"
+                id="calculation-note"
+                placeholder="Add a note (optional)"
+            >
+
+            <!-- Keypad -->
+            <div class="keypad">
+
+                <button data-action="clear">C</button>
+                <button data-action="delete">⌫</button>
+                <button data-operator="/">÷</button>
+                <button data-operator="*">×</button>
+
+                <button data-number="7">7</button>
+                <button data-number="8">8</button>
+                <button data-number="9">9</button>
+                <button data-operator="-">−</button>
+
+                <button data-number="4">4</button>
+                <button data-number="5">5</button>
+                <button data-number="6">6</button>
+                <button data-operator="+">+</button>
+
+                <button data-number="1">1</button>
+                <button data-number="2">2</button>
+                <button data-number="3">3</button>
+                <button data-action="percent">%</button>
+                
+
+                <button type="button" data-action="equals" class="equals">
+                    =
+                </button>
+
+                <button data-number="0">0</button>
+                <button data-number="00">00</button>
+                <button data-number=".">.</button>
+            
+
+            </div>
+
+        </section>
+
+
+        <!-- History Section -->
+        <section class="history-panel">
+
+            <!-- History Header -->
+            <header class="history-header">
+
+                <h2>History</h2>
+
+                <div class="history-actions">
+                    <button id="clear-history">Clear</button>
+                </div>
+
+            </header>
+
+            <!-- Search -->
+            <input
+                type="text"
+                id="search-history"
+                placeholder="Search history..."
+            >
+
+            <!-- History Table -->
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Expression</th>
+                        <th>Note</th>
+                        <th></th>
+                    </tr>
+                </thead>
+
+                <tbody id="history-list">
+
+                    <!-- History records will appear here -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section id="ai-chat-section" class="ai-chat-box" aria-label="AI Math Assistant">
+        <h2>AI MathBot</h2>
+        <div id="chat-messages" class="chat-messages">
+            <div class="chat-msg bot-msg">Namaste! Kisi bhi calculation, formula, ya math problem ke baare mein poochiye.</div>
+        </div>
+        <div class="chat-input-row">
+            <input
+            type="text"
+            id="chat-input"
+            placeholder="Ask a math question..."
+            aria-label="Ask AI math assistant"
+            />
+            <button type="button" id="send-chat-btn">Send</button>
+        </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
